@@ -1,0 +1,6 @@
+name=input()
+scor=int(input())
+deportment=input()
+print("my name is:",name)
+print("my scor is:",scor/10,"/10")
+print("my deportmentis:",deportment)
